@@ -1,2 +1,2 @@
 # 100days_codingQS
-100 days coding questions
+100 days basic coding questions for interview
